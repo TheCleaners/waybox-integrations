@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Integration test: the Waybar page Waybox ships (data/integrations/waybar.lua),
+"""Integration test: this repository's Waybar page (integrations/waybar.lua),
 through wbconf-lua, with wb.json underneath.
 
 1. No config of the user's (nor a default to read): Waybar's defaults, and

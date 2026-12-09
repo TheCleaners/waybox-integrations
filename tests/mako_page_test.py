@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Integration test: the mako page Waybox ships (data/integrations/mako.lua),
+"""Integration test: this repository's mako page (integrations/mako.lua),
 through wbconf-lua, with wb.ini underneath.
 
 1. No config file: mako's defaults shown.
