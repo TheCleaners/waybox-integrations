@@ -5,7 +5,9 @@ Integration files for programs that go with
 daemons, launchers, wallpaper setters, input methods. Each tells Waybox's
 settings program, *wbconf*, how to start the program, which options it
 takes, and, for some, a settings page in Lua. The format is described in
-`waybox-integration(5)`.
+[`waybox-integration(5)`](https://github.com/TheCleaners/waybox/wiki/waybox-integration.5),
+and the [manual](https://github.com/TheCleaners/waybox/wiki/Companion-programs)
+covers companion programs in general.
 
 These are for programs whose own package doesn't ship a file yet. When a
 program ships its own, its file here is retired.
